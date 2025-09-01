@@ -66,7 +66,7 @@ export default {
       this.showMask = !this.showMask
     }
   }
-}15
+}165
 </script>
 
 <style lang="stylus">
